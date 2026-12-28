@@ -13,7 +13,10 @@
     "groups": [
       {
         "group": "Démarrer",
-        "pages": ["index", "prerequis"]
+        "pages": [
+          "index",
+          "prerequis"
+        ]
       },
       {
         "group": "Installation",
@@ -25,16 +28,12 @@
       },
       {
         "group": "Aide",
-        "pages": ["premiere-ouverture", "depannage"]
+        "pages": [
+          "premiere-ouverture",
+          "depannage"
+        ]
       }
     ]
-  },
-  "navbar": {
-    "primary": {
-      "type": "button",
-      "label": "Télécharger",
-      "href": "https://REMPLACER-PAGE-TELECHARGEMENT"
-    }
   },
   "footer": {
     "socials": {}
